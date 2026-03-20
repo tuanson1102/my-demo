@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --foreground-rgb: 241, 245, 249;
+  --background-start-rgb: 15, 15, 26;
+  --background-end-rgb: 15, 15, 26;
+}
+
+body {
+  color: rgb(var(--foreground-rgb));
+  background: linear-gradient(
+      to bottom,
+      transparent,
+      rgb(var(--background-end-rgb))
+    )
+    rgb(var(--background-start-rgb));
+}
+
+@layer utilities {
+  .glass {
+    @apply border border-white/20 bg-white/5 backdrop-blur-xl;
+  }
+  .glass-dark {
+    @apply border border-white/10 bg-black/20 backdrop-blur-2xl;
+  }
+  .glass-card {
+    @apply border border-white/10 bg-white/5 backdrop-blur-lg rounded-[32px];
+  }
+}
